@@ -9,7 +9,7 @@ document.addEventListener('DOMContentLoaded', function () {
     // ==========================================
     function setupWhatsAppButtons() {
         const config = window.CONFIG || {};
-        const whatsappNumber = config.whatsappPrimary || '5215512345678';
+        const whatsappNumber = config.whatsappPrimary || '5216634062727';
 
         // CTA Hero - (Eliminado: ahora apunta directamente a #videos en el HTML)
 
